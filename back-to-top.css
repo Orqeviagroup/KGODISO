@@ -1,0 +1,105 @@
+/* ========================================
+   BACK TO TOP BUTTON
+   ======================================== */
+
+#backToTop {
+    position: fixed;
+    right: 22px;
+    bottom: 85px;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #d7ad3f;
+    color: #111;
+
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1;
+
+    border: none;
+    border-radius: 50%;
+
+    text-decoration: none;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(15px);
+
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease,
+        transform 0.3s ease,
+        background-color 0.3s ease;
+
+    z-index: 1100;
+
+    cursor: pointer;
+}
+
+
+/* ========================================
+   SHOW BUTTON
+   ======================================== */
+
+#backToTop.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+/* ========================================
+   HOVER
+   ======================================== */
+
+#backToTop:hover {
+    background: #e6c25c;
+    color: #111;
+    transform: translateY(-4px);
+}
+
+
+/* ========================================
+   ACTIVE / CLICK
+   ======================================== */
+
+#backToTop:active {
+    transform: translateY(-1px);
+}
+
+
+/* ========================================
+   FOCUS
+   ======================================== */
+
+#backToTop:focus {
+    outline: 2px solid #d7ad3f;
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   MOBILE
+   ======================================== */
+
+@media (max-width: 700px) {
+
+    #backToTop {
+        width: 40px;
+        height: 40px;
+
+        right: 14px;
+        bottom: 75px;
+
+        font-size: 22px;
+    }
+
+}

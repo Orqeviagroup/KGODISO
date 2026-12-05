@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        3K Group | Ratings & Comments
+    </title>
+
+    <meta name="description"
+          content="Rate 3K Group and leave a comment about your experience.">
+
+    <meta name="keywords"
+          content="3K Group ratings, 3K Group reviews, 3K Group comments">
+
+    <meta name="author"
+          content="3K Group (Pty) Ltd">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+        <link rel="stylesheet" href="back-to-top.css">
+
+</head>
+
+<body>
+
+
+<header class="header">
+
+    <div class="container nav-container">
+
+         <img src="images/3k- logo.jpeg"
+                 alt="3K Group Logo"
+                 class="logo-icon">
+
+        <a href="index.html"
+           class="logo">
+
+            <span class="logo-number">
+                3K
+            </span>
+
+            <span class="logo-text">
+                GROUP
+            </span>
+
+        </a>
+
+
+        <nav class="navbar"
+             id="navbar">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="gallery.html">
+                Gallery
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+            <a href="about.html">
+                About Us
+            </a>
+
+            <a href="ratings.html">
+                Ratings
+            </a>
+
+            <a href="contact.html"
+               class="nav-button">
+                Request a Quote
+            </a>
+
+        </nav>
+
+
+        <button class="menu-button"
+                id="menuButton">
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+
+<main>
+
+
+<section class="page-hero">
+
+    <div class="container">
+
+        <p class="section-label">
+            CLIENT FEEDBACK
+        </p>
+
+        <h1>
+            Ratings &
+            <span>Comments.</span>
+        </h1>
+
+        <p>
+            Share your experience with 3K Group.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="section ratings-section">
+
+    <div class="container ratings-grid">
+
+
+        <div class="rating-summary">
+
+            <p class="section-label">
+                YOUR EXPERIENCE
+            </p>
+
+            <h2>
+                Tell us
+                <span>what you think.</span>
+            </h2>
+
+            <p>
+                Your feedback helps us understand
+                what clients value and where we can
+                improve.
+            </p>
+
+
+            <div class="average-rating">
+
+                <strong id="averageRating">
+                    0.0
+                </strong>
+
+                <span>
+                    ★
+                </span>
+
+                <small id="ratingCount">
+                    0 ratings
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <form class="rating-form"
+              id="ratingForm">
+
+
+            <div class="form-group">
+
+                <label for="reviewName">
+                    Name
+                </label>
+
+                <input
+                    type="text"
+                    id="reviewName"
+                    placeholder="Your name"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="reviewRating">
+                    Rating
+                </label>
+
+                <select
+                    id="reviewRating"
+                    required>
+
+                    <option value="">
+                        Choose a rating
+                    </option>
+
+                    <option value="5">
+                        ★★★★★ — 5
+                    </option>
+
+                    <option value="4">
+                        ★★★★☆ — 4
+                    </option>
+
+                    <option value="3">
+                        ★★★☆☆ — 3
+                    </option>
+
+                    <option value="2">
+                        ★★☆☆☆ — 2
+                    </option>
+
+                    <option value="1">
+                        ★☆☆☆☆ — 1
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="reviewComment">
+                    Comment
+                </label>
+
+                <textarea
+                    id="reviewComment"
+                    rows="6"
+                    placeholder="Write your comment..."
+                    required></textarea>
+
+            </div>
+
+
+            <button
+                class="button primary-button"
+                type="submit">
+
+                Submit Rating
+
+            </button>
+
+
+            <p id="ratingMessage"
+               class="form-message">
+            </p>
+
+        </form>
+
+    </div>
+
+
+    <div class="container comments-area">
+
+        <div class="section-heading">
+
+            <p class="section-label">
+                COMMENTS
+            </p>
+
+            <h2>
+                What clients
+                <span>have shared.</span>
+            </h2>
+
+        </div>
+
+
+        <div id="commentsList"
+             class="comments-list">
+        </div>
+
+
+        <p id="noComments"
+           class="empty-comments">
+
+            No comments have been added yet.
+
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+    <div class="icon-nav" aria-label="Previous and next page navigation">
+  <a href="gallery.html" class="nav-icon" aria-label="Previous page">←</a>
+  <a href="about.html" class="nav-icon" aria-label="Next page">→</a>
+</div>
+
+    <a href="#" id="backToTop" aria-label="Back to top">↑</a>
+
+
+</div>
+
+
+<footer class="footer">
+
+    <div class="container">
+
+        <p>
+            © <span id="year"></span>
+            3K Group (Pty) Ltd.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- WhatsApp Button -->
+
+<a class="whatsapp-button"
+   href="https://wa.me/+27615474001"
+   target="_blank"
+   aria-label="Contact 3K Group on WhatsApp">
+
+    WhatsApp
+
+</a>
+
+
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
