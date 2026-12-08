@@ -41,6 +41,17 @@ a {
     padding: 100px 0;
 }
 
+/* Keep the active navigation link gold */
+.navbar a.active {
+    color: #d7ad3f;
+    font-weight: bold;
+}
+
+/* Keep the active link gold when hovering */
+.navbar a.active:hover {
+    color: #d7ad3f;
+}
+
 
 /* =========================
    HEADER

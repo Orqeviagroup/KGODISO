@@ -4,6 +4,42 @@
 ========================= */
 
 
+// Get the current page name
+const currentPage = window.location.pathname
+    .split("/")
+    .pop()
+    .toLowerCase() || "index.html";
+
+// Get all navigation links
+const navLinks = document.querySelectorAll(
+    ".navbar a[data-page]"
+);
+
+// Check each link
+navLinks.forEach(link => {
+
+    const linkPage = link.getAttribute("href")
+        .split("/")
+        .pop()
+        .toLowerCase();
+
+    // Highlight the current page
+    if (linkPage === currentPage) {
+
+        link.classList.add("active");
+
+        // Tell the browser this is the current page
+        link.setAttribute("aria-current", "page");
+
+    } else {
+
+        link.classList.remove("active");
+        link.removeAttribute("aria-current");
+    }
+
+});
+
+
 document.addEventListener("DOMContentLoaded", function () {
 
 
